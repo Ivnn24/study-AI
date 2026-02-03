@@ -1,0 +1,8 @@
+
+{
+  "name": "AI Study Buddy",
+  "description": "A comprehensive AI-powered learning platform that transforms your notes into summaries, quizzes, and flashcards to supercharge your study sessions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
